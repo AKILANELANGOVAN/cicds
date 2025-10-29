@@ -1,0 +1,19 @@
+version: 0.2
+ 
+phases:
+  install:
+    commands:
+      - echo "No dependencies to install for HTML site"
+ 
+  build:
+    commands:
+      - echo "Build started on `date`"
+      - echo "Copying HTML files..."
+      - mkdir -p dist
+      - cp *.html dist/
+ 
+artifacts:
+  files:
+    - '**/*'
+  base-directory: dist
+  discard-paths: yes
